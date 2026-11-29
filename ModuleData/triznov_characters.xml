@@ -399,7 +399,7 @@
 			<EquipmentRoster>
 				<equipment slot="Item0" id="Item.mp_vlandian_long_sword" />
 				<equipment slot="Item1" id="Item.triznov_pan_shield" />
-				<equipment slot="Head" id="Item.bb_bascinet_hounskull_2_gold" />
+				<equipment slot="Head" id="Item.bb_bascinet_hounskull_2_trimmed" />
 				<equipment slot="Body" id="Item.bb_cuirass_coat_trim" />
 				<equipment slot="Leg" id="Item.bb_plate_legs_trim" />
 				<equipment slot="Gloves" id="Item.bb_plate_gauntlets_trim" />
@@ -440,7 +440,7 @@
 			<EquipmentRoster>
 				<equipment slot="Item0" id="Item.mp_vlandian_long_sword" />
 				<equipment slot="Item1" id="Item.triznov_pan_shield" />
-				<equipment slot="Head" id="Item.bb_bascinet_hounskull_2_gold" />
+				<equipment slot="Head" id="Item.bb_bascinet_hounskull_2_trimmed" />
 				<equipment slot="Body" id="Item.bb_cuirass_coat_trim" />
 				<equipment slot="Leg" id="Item.bb_plate_legs_trim" />
 				<equipment slot="Gloves" id="Item.bb_plate_gauntlets_trim" />

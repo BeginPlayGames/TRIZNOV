@@ -3,6 +3,15 @@
 		<material name="bb">
 			<simulation stretching_stiffness="0.500" anchor_stiffness="1.000" bending_stiffness="0.500" shearing_stiffness_="0.500" damping="0.950" gravity="10.000" linear_inertia="0.100" max_linear_velocity="-1.000" linear_velocity_multiplier="1.000" wind="0.100" air_drag_multiplier="0.100"/>
 		</material>
+		<material name="bb_maille_barding">
+			<simulation stretching_stiffness="1.000" anchor_stiffness="0.800" bending_stiffness="0.500" shearing_stiffness_="0.500" damping="0.200" gravity="15.000" linear_inertia="0.100" max_linear_velocity="-1.000" linear_velocity_multiplier="1.000" wind="0.100" air_drag_multiplier="0.600"/>
+		</material>
+		<material name="bb_mantle">
+			<simulation stretching_stiffness="1.000" anchor_stiffness="1.000" bending_stiffness="0.950" shearing_stiffness_="1.000" damping="0.700" gravity="10.000" linear_inertia="0.100" max_linear_velocity="-1.000" linear_velocity_multiplier="1.000" wind="0.050" air_drag_multiplier="0.100"/>
+		</material>
+		<material name="bb_plume">
+			<simulation stretching_stiffness="0.900" anchor_stiffness="1.000" bending_stiffness="1.000" shearing_stiffness_="0.950" damping="0.500" gravity="-1.000" linear_inertia="0.050" max_linear_velocity="-1.000" linear_velocity_multiplier="1.000" wind="0.200" air_drag_multiplier="0.050"/>
+		</material>
 	</materials>
 </base>
 

@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='utf-8'?>
 <bodies>
 	<body name="bb_bascinet" owner_skeleton="human_skeleton">
 		<capsules>
@@ -6,12 +5,188 @@
 				<points>
 					<point radius="0.100">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.100">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+		</capsules>
+	</body>
+	<body name="bb_besagews" owner_skeleton="human_skeleton">
+		<capsules>
+			<capsule name="l_arm" length="0.100" origin="0.000, 0.000, 0.000" frame="-0.834051, -0.035514, -0.550543, 0.000000, -0.090243, -0.975702, 0.199655, 0.000000, -0.544256, 0.216205, 0.810580, 0.000000, -0.280410, -0.003424, 1.346923, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="l_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="-0.834051, -0.035514, -0.550543, 0.000000, -0.090243, -0.975702, 0.199655, 0.000000, -0.544256, 0.216205, 0.810580, 0.000000, -0.199858, -0.008462, 1.399686, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="l_chest" length="0.060" origin="0.000, 0.000, 0.000" frame="-0.000000, 0.339393, -0.940638, 0.000000, 0.000000, 0.940642, 0.339394, 0.000000, 0.999996, 0.000000, -0.000000, 0.000000, -0.084571, 0.022803, 1.363621, 1.000000">
+				<points>
+					<point radius="0.130">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_arm" length="0.100" origin="0.000, 0.000, 0.000" frame="0.834051, -0.035514, -0.550543, 0.000000, 0.090243, -0.975702, 0.199655, 0.000000, -0.544256, -0.216205, -0.810580, 0.000000, 0.280000, -0.000000, 1.350000, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="0.834051, -0.035514, -0.550543, 0.000000, 0.090243, -0.975702, 0.199655, 0.000000, -0.544256, -0.216205, -0.810580, 0.000000, 0.200000, -0.010000, 1.400000, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_chest" length="0.060" origin="0.000, 0.000, 0.000" frame="-0.000000, 0.339392, -0.940636, 0.000000, 0.000000, 0.940634, 0.339391, 0.000000, 0.999992, 0.000000, -0.000000, 0.000000, 0.083205, 0.020763, 1.363893, 1.000000">
+				<points>
+					<point radius="0.130">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+		</capsules>
+	</body>
+	<body name="bb_frogmouth" owner_skeleton="human_skeleton">
+		<capsules>
+			<capsule name="head" length="0.170" origin="0.000, 0.000, 0.000" frame="-0.000001, 0.044505, 0.999009, 0.000000, 0.000002, 0.999009, -0.044505, 0.000000, -0.999999, 0.000002, -0.000001, 0.000000, -0.000000, 0.016936, 1.570865, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.110">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="head1" length="0.170" origin="0.000, 0.000, 0.000" frame="-0.000000, -0.188238, 0.982120, 0.000000, 0.000000, 0.982120, 0.188238, 0.000000, -0.999999, 0.000000, -0.000000, 0.000000, 0.000000, 0.085067, 1.560629, 1.000000">
+				<points>
+					<point radius="0.140">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="shoulder" length="0.190" origin="0.000, 0.000, 0.000" frame="0.999981, -0.000167, 0.006133, 0.000000, 0.000003, 0.999641, 0.026797, 0.000000, -0.006135, -0.026796, 0.999621, 0.000000, -0.095611, -0.021577, 1.452782, 1.000000">
+				<points>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="0.834051, -0.035514, -0.550543, 0.000000, 0.090243, -0.975702, 0.199655, 0.000000, -0.544256, -0.216205, -0.810580, 0.000000, 0.200365, -0.003949, 1.400808, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="l_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="-0.834051, -0.035514, -0.550543, 0.000000, -0.090243, -0.975702, 0.199655, 0.000000, -0.544256, 0.216205, 0.810580, 0.000000, -0.199503, -0.004622, 1.398900, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="back" length="0.190" origin="0.000, 0.000, 0.000" frame="-0.026875, -0.000000, -0.999638, 0.000000, -0.999639, -0.000000, 0.026875, 0.000000, -0.000000, 0.999999, -0.000000, 0.000000, 0.000000, -0.020000, 1.350000, 1.000000">
+				<points>
+					<point radius="0.160">
+						<bones>
+							<bone name="spine1" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.160">
+						<bones>
+							<bone name="spine1" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -24,12 +199,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -38,12 +213,12 @@
 				<points>
 					<point radius="0.155">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.160">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -52,12 +227,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.145">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -66,12 +241,12 @@
 				<points>
 					<point radius="0.155">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.160">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -80,12 +255,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -98,12 +273,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -112,12 +287,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -126,12 +301,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -140,12 +315,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -154,12 +329,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -168,12 +343,12 @@
 				<points>
 					<point radius="0.090">
 						<bones>
-							<bone name="r_foretwist" weight="1.000" />
+							<bone name="r_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.070">
 						<bones>
-							<bone name="r_foretwist" weight="1.000" />
+							<bone name="r_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -182,12 +357,12 @@
 				<points>
 					<point radius="0.090">
 						<bones>
-							<bone name="l_foretwist" weight="1.000" />
+							<bone name="l_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.070">
 						<bones>
-							<bone name="l_foretwist" weight="1.000" />
+							<bone name="l_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -196,12 +371,12 @@
 				<points>
 					<point radius="0.080">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.100">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -210,12 +385,12 @@
 				<points>
 					<point radius="0.080">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.100">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -228,26 +403,142 @@
 				<points>
 					<point radius="0.120">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.110">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
 			</capsule>
-			<capsule name="shoulder" length="0.200" origin="0.000, 0.000, 0.000" frame="0.999981, -0.000167, 0.006133, 0.000000, 0.000003, 0.999641, 0.026797, 0.000000, -0.006135, -0.026796, 0.999621, 0.000000, -0.100860, 0.015262, 1.398777, 1.000000">
+			<capsule name="shoulder" length="0.130" origin="0.000, 0.000, 0.000" frame="0.999981, -0.000167, 0.006133, 0.000000, 0.000003, 0.999641, 0.026797, 0.000000, -0.006135, -0.026796, 0.999621, 0.000000, -0.062571, 0.019994, 1.400230, 1.000000">
 				<points>
 					<point radius="0.190">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.190">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="head1" length="0.170" origin="0.000, 0.000, 0.000" frame="-0.000000, -0.188238, 0.982120, 0.000000, 0.000000, 0.982120, 0.188238, 0.000000, -0.999999, 0.000000, -0.000000, 0.000000, 0.000000, 0.085067, 1.560629, 1.000000">
+				<points>
+					<point radius="0.130">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.110">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+		</capsules>
+	</body>
+	<body name="bb_greathelm_mantle" owner_skeleton="human_skeleton">
+		<capsules>
+			<capsule name="head" length="0.170" origin="0.000, 0.000, 0.000" frame="-0.000001, 0.044505, 0.999009, 0.000000, 0.000002, 0.999009, -0.044505, 0.000000, -0.999999, 0.000002, -0.000001, 0.000000, -0.000000, 0.016936, 1.570865, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.110">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="head1" length="0.170" origin="0.000, 0.000, 0.000" frame="-0.000000, -0.188238, 0.982120, 0.000000, 0.000000, 0.982120, 0.188238, 0.000000, -0.999999, 0.000000, -0.000000, 0.000000, 0.000000, 0.085067, 1.560629, 1.000000">
+				<points>
+					<point radius="0.140">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="head" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="shoulder" length="0.190" origin="0.000, 0.000, 0.000" frame="0.999981, -0.000167, 0.006133, 0.000000, 0.000003, 0.999641, 0.026797, 0.000000, -0.006135, -0.026796, 0.999621, 0.000000, -0.095611, -0.021577, 1.452782, 1.000000">
+				<points>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.140">
+						<bones>
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_arm" length="0.100" origin="0.000, 0.000, 0.000" frame="0.834051, -0.035514, -0.550543, 0.000000, 0.090243, -0.975702, 0.199655, 0.000000, -0.544256, -0.216205, -0.810580, 0.000000, 0.280000, -0.000000, 1.350000, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="r_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="l_arm" length="0.100" origin="0.000, 0.000, 0.000" frame="-0.834051, -0.035514, -0.550543, 0.000000, -0.090243, -0.975702, 0.199655, 0.000000, -0.544256, 0.216205, 0.810580, 0.000000, -0.280410, -0.003424, 1.346923, 1.000000">
+				<points>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.090">
+						<bones>
+							<bone name="l_upperarm_twist" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="r_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="0.834051, -0.035514, -0.550543, 0.000000, 0.090243, -0.975702, 0.199655, 0.000000, -0.544256, -0.216205, -0.810580, 0.000000, 0.200365, -0.003949, 1.400808, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="r_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="l_clavicle" length="0.020" origin="0.000, 0.000, 0.000" frame="-0.834051, -0.035514, -0.550543, 0.000000, -0.090243, -0.975702, 0.199655, 0.000000, -0.544256, 0.216205, 0.810580, 0.000000, -0.199503, -0.004622, 1.398900, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="l_clavicle" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -260,12 +551,12 @@
 				<points>
 					<point radius="0.120">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.110">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -274,12 +565,12 @@
 				<points>
 					<point radius="0.120">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.110">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -288,12 +579,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.140">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -302,12 +593,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.140">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -316,12 +607,12 @@
 				<points>
 					<point radius="0.160">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.160">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -330,12 +621,210 @@
 				<points>
 					<point radius="0.160">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.160">
 						<bones>
-							<bone name="spine2" weight="1.000" />
+							<bone name="spine2" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+		</capsules>
+	</body>
+	<body name="bb_horse" owner_skeleton="horse_skeleton">
+		<capsules>
+			<capsule name="horse_ribcage" length="0.330" origin="0.000, 0.000, 0.000" frame="0.000024, 0.998123, -0.061243, 0.000000, 0.000205, -0.061243, -0.998123, 0.000000, -1.000000, 0.000011, -0.000206, 0.000000, 0.000006, 0.352822, 1.260661, 1.000000">
+				<points>
+					<point radius="0.290">
+						<bones>
+							<bone name="horsespine3" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.320">
+						<bones>
+							<bone name="horsespine3" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_spine" length="0.320" origin="0.000, 0.000, 0.000" frame="0.000001, 0.999786, 0.020690, 0.000000, 0.000208, 0.020690, -0.999786, 0.000000, -1.000000, 0.000005, -0.000208, 0.000000, 0.000024, -0.097827, 1.160079, 1.000000">
+				<points>
+					<point radius="0.320">
+						<bones>
+							<bone name="horsespine2" weight="1.000"/>
+							<bone name="horsespine2" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.350">
+						<bones>
+							<bone name="horsespine3" weight="1.000"/>
+							<bone name="horsespine3" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_pelvis" length="0.240" origin="0.000, 0.000, 0.000" frame="0.000114, 0.998382, 0.056857, 0.000000, 0.000207, 0.056857, -0.998382, 0.000000, -1.000000, 0.000125, -0.000200, 0.000000, 0.000029, -0.370262, 1.186581, 1.000000">
+				<points>
+					<point radius="0.310">
+						<bones>
+							<bone name="horsepelvis" weight="1.000"/>
+							<bone name="horsepelvis" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.330">
+						<bones>
+							<bone name="horsespine2" weight="1.000"/>
+							<bone name="horsespine2" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_fl_leg_1" length="0.250" origin="0.000, 0.000, 0.000" frame="-0.058806, 0.173182, -0.983132, 0.000000, 0.030040, 0.984698, 0.171662, 0.000000, 0.997817, -0.019439, -0.063109, 0.000000, -0.134067, 0.659232, 1.211426, 1.000000">
+				<points>
+					<point radius="0.180">
+						<bones>
+							<bone name="horselleg1" weight="1.000"/>
+							<bone name="horselleg1" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.170">
+						<bones>
+							<bone name="horselleg2" weight="1.000"/>
+							<bone name="horselleg2" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_fl_leg_2" length="0.570" origin="0.000, 0.000, 0.000" frame="0.018220, 0.017064, -0.999688, 0.000000, -0.058581, 0.998155, 0.015970, 0.000000, 0.998116, 0.058271, 0.019186, 0.000000, -0.160530, 0.687156, 0.932130, 1.000000">
+				<points>
+					<point radius="0.170">
+						<bones>
+							<bone name="horselleg2" weight="1.000"/>
+							<bone name="horselleg2" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="horselleg3" weight="1.000"/>
+							<bone name="horselleg3" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_rl_leg_1" length="0.320" origin="0.000, 0.000, 0.000" frame="0.021238, 0.640204, -0.767911, 0.000000, -0.065830, 0.767313, 0.637885, 0.000000, 0.997605, 0.037004, 0.058441, 0.000000, -0.133465, -0.501122, 1.336974, 1.000000">
+				<points>
+					<point radius="0.170">
+						<bones>
+							<bone name="horselfemur" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.190">
+						<bones>
+							<bone name="horselfemur" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_rl_leg_2" length="0.490" origin="0.000, 0.000, 0.000" frame="0.024871, -0.576596, -0.816651, 0.000000, 0.040989, 0.816805, -0.575456, 0.000000, 0.998850, -0.019162, 0.043949, 0.000000, -0.156492, -0.381414, 0.995947, 1.000000">
+				<points>
+					<point radius="0.180">
+						<bones>
+							<bone name="horseltibia" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.130">
+						<bones>
+							<bone name="horseltibia" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_fr_leg_1" length="0.250" origin="0.000, 0.000, 0.000" frame="0.103011, 0.038032, -0.993953, 0.000000, -0.000558, 0.999271, 0.038178, 0.000000, 0.994680, -0.003378, 0.102958, 0.000000, 0.131896, 0.684616, 1.218148, 1.000000">
+				<points>
+					<point radius="0.180">
+						<bones>
+							<bone name="horserleg1" weight="1.000"/>
+							<bone name="horserleg1" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.190">
+						<bones>
+							<bone name="horserleg2" weight="1.000"/>
+							<bone name="horserleg2" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_rr_leg_2" length="0.490" origin="0.000, 0.000, 0.000" frame="-0.039560, -0.576212, -0.816343, 0.000000, -0.040497, 0.817235, -0.574879, 0.000000, 0.998396, 0.010318, -0.055664, 0.000000, 0.167708, -0.387728, 0.985317, 1.000000">
+				<points>
+					<point radius="0.160">
+						<bones>
+							<bone name="horseltibia" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.130">
+						<bones>
+							<bone name="horseltibia" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_fr_leg_2" length="0.580" origin="0.000, 0.000, 0.000" frame="-0.032417, -0.000715, -0.999474, 0.000000, 0.003145, 0.999995, -0.000818, 0.000000, 0.999470, -0.003170, -0.032415, 0.000000, 0.171766, 0.688684, 0.966651, 1.000000">
+				<points>
+					<point radius="0.170">
+						<bones>
+							<bone name="horserleg2" weight="1.000"/>
+							<bone name="horserleg2" weight="0.000"/>
+						</bones>
+					</point>
+					<point radius="0.120">
+						<bones>
+							<bone name="horserleg3" weight="1.000"/>
+							<bone name="horserleg3" weight="0.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="horse_rr_leg_1" length="0.330" origin="0.000, 0.000, 0.000" frame="0.021247, 0.640142, -0.767958, 0.000000, -0.065786, 0.767355, 0.637819, 0.000000, 0.997599, 0.036969, 0.058417, 0.000000, 0.130000, -0.500000, 1.340000, 1.000000">
+				<points>
+					<point radius="0.170">
+						<bones>
+							<bone name="horserfemur" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.190">
+						<bones>
+							<bone name="horserfemur" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="right_back" length="0.530" origin="0.000, 0.000, 0.000" frame="-0.054662, 0.018770, -0.998328, 0.000000, -0.072391, 0.997118, 0.022711, 0.000000, 0.995877, 0.073511, -0.053146, 0.000000, 0.150844, -0.633371, 0.637303, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="horserlargecannon" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.100">
+						<bones>
+							<bone name="horserlargecannon" weight="1.000"/>
+						</bones>
+					</point>
+				</points>
+			</capsule>
+			<capsule name="left_back" length="0.530" origin="0.000, 0.000, 0.000" frame="0.050906, 0.026409, -0.998348, 0.000000, -0.072348, 0.997109, 0.022687, 0.000000, 0.996075, 0.071075, 0.052671, 0.000000, -0.150000, -0.630000, 0.640000, 1.000000">
+				<points>
+					<point radius="0.120">
+						<bones>
+							<bone name="horsellargecannon" weight="1.000"/>
+						</bones>
+					</point>
+					<point radius="0.100">
+						<bones>
+							<bone name="horsellargecannon" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -348,12 +837,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -362,12 +851,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -376,12 +865,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -390,12 +879,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -404,12 +893,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -422,12 +911,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -436,12 +925,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -450,12 +939,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.145">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -464,12 +953,12 @@
 				<points>
 					<point radius="0.145">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -478,12 +967,12 @@
 				<points>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.150">
 						<bones>
-							<bone name="pelvis" weight="1.000" />
+							<bone name="pelvis" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -492,12 +981,12 @@
 				<points>
 					<point radius="0.110">
 						<bones>
-							<bone name="r_calf" weight="1.000" />
+							<bone name="r_calf" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.100">
 						<bones>
-							<bone name="r_calf" weight="1.000" />
+							<bone name="r_calf" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -506,12 +995,12 @@
 				<points>
 					<point radius="0.110">
 						<bones>
-							<bone name="l_calf" weight="1.000" />
+							<bone name="l_calf" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.100">
 						<bones>
-							<bone name="l_calf" weight="1.000" />
+							<bone name="l_calf" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -524,12 +1013,12 @@
 				<points>
 					<point radius="0.130">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.130">
 						<bones>
-							<bone name="head" weight="1.000" />
+							<bone name="head" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -542,12 +1031,12 @@
 				<points>
 					<point radius="0.160">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.140">
 						<bones>
-							<bone name="r_thigh" weight="1.000" />
+							<bone name="r_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -556,12 +1045,12 @@
 				<points>
 					<point radius="0.160">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.140">
 						<bones>
-							<bone name="l_thigh" weight="1.000" />
+							<bone name="l_thigh" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -570,12 +1059,12 @@
 				<points>
 					<point radius="0.080">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.090">
 						<bones>
-							<bone name="r_upperarm_twist" weight="1.000" />
+							<bone name="r_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -584,12 +1073,12 @@
 				<points>
 					<point radius="0.080">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.090">
 						<bones>
-							<bone name="l_upperarm_twist" weight="1.000" />
+							<bone name="l_upperarm_twist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -598,12 +1087,12 @@
 				<points>
 					<point radius="0.090">
 						<bones>
-							<bone name="r_foretwist" weight="1.000" />
+							<bone name="r_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.070">
 						<bones>
-							<bone name="r_foretwist" weight="1.000" />
+							<bone name="r_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -612,48 +1101,12 @@
 				<points>
 					<point radius="0.090">
 						<bones>
-							<bone name="l_foretwist" weight="1.000" />
+							<bone name="l_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 					<point radius="0.070">
 						<bones>
-							<bone name="l_foretwist" weight="1.000" />
-						</bones>
-					</point>
-				</points>
-			</capsule>
-		</capsules>
-	</body>
-<body name="Simple_Body" owner_skeleton="human_skeleton">
-		<capsules>
-			<capsule name="l_thigh" length="0.280" origin="0.000, 0.000, 0.000" frame="-0.078250, -0.066326, -0.994725, 0.000000, -0.005993, 0.997798, -0.066059, 0.000000, 0.996916, 0.000791, -0.078475, 0.000000, -0.103553, 0.014869, 0.800512, 1.000000">
-				<points>
-					<point radius="0.140">
-						<bones>
-							<bone name="l_thigh" weight="1.000" />
-							<bone name="l_thigh" weight="0.000" />
-						</bones>
-					</point>
-					<point radius="0.140">
-						<bones>
-							<bone name="l_thigh" weight="1.000" />
-							<bone name="l_thigh" weight="0.000" />
-						</bones>
-					</point>
-				</points>
-			</capsule>
-			<capsule name="r_thigh" length="0.270" origin="0.000, 0.000, 0.000" frame="0.078249, -0.066325, -0.994725, 0.000000, 0.005991, 0.997798, -0.066059, 0.000000, 0.996916, -0.000791, 0.078475, 0.000000, 0.102069, 0.017968, 0.794654, 1.000000">
-				<points>
-					<point radius="0.140">
-						<bones>
-							<bone name="r_thigh" weight="1.000" />
-							<bone name="r_thigh" weight="0.000" />
-						</bones>
-					</point>
-					<point radius="0.150">
-						<bones>
-							<bone name="r_thigh" weight="1.000" />
-							<bone name="r_thigh" weight="0.000" />
+							<bone name="l_foretwist" weight="1.000"/>
 						</bones>
 					</point>
 				</points>
@@ -661,3 +1114,4 @@
 		</capsules>
 	</body>
 </bodies>
+
