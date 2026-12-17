@@ -1,3 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 *.tpac filter=lfs diff=lfs merge=lfs -text
+AssetPackages/pack3.tpac -filter -diff -merge binary
+DsAssetPackages/*.tpac -filter -diff -merge binary

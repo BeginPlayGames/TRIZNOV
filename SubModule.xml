@@ -99,5 +99,8 @@
                 <GameType value="MultiplayerGame" />
             </IncludedGameTypes>
         </XmlNode>
+        <XmlNode>
+            <XmlName id="Monsters" path="umpalumpa_monsters" />
+        </XmlNode>
     </Xmls>
 </Module>

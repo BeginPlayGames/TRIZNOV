@@ -1462,5 +1462,31 @@
 		</ItemComponent>
 	</Item>
 
+	<!-- UMPALUMPA RIDEABLE COMBAT SNAIL -->
+	<Item
+		multiplayer_item="true"
+		id="umpalumpa_snail"
+		name="{=!}Боевая улитка"
+		mesh="umpalumpa_snail_mesh"
+		culture="Culture.neutral_culture"
+		item_category="horse"
+		value="1"
+		is_merchandise="false"
+		weight="400"
+		difficulty="0"
+		appearance="1"
+		Type="Horse">
+		<ItemComponent>
+			<Horse
+				monster="Monster.umpalumpa_snail"
+				maneuver="76"
+				speed="55"
+				charge_damage="10"
+				body_length="105"
+				extra_health="150"
+				is_mountable="true" />
+		</ItemComponent>
+	</Item>
+
 </Items>
 

@@ -4,4 +4,5 @@
   <XMLDirectory>..\WOTS\Modules\TRIZNOV\</XMLDirectory>
   <ModuleAssemblyDirectory>..\WOTS\bin\</ModuleAssemblyDirectory>
   <file id="soln_item_holsters" name="ModuleData/triznov_item_holsters.xml" type="item_holster" />
+  <file id="soln_action_sets" name="ModuleData/action_sets.xml" type="action_set" />
 </base>
