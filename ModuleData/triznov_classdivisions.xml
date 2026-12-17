@@ -763,4 +763,58 @@
 		movement_speed="0.68" combat_movement_speed="0.68" acceleration="1.8" hitpoints="100">
 		<Perks />
 	</MPClassDivision>
+
+	<!-- Festive Snowball Event Faction (Red Sturgian Berserkers) -->
+	<MPClassDivision id="snowball_berserker" culture="Culture.snowball"
+		hero="snowball_berserker_hero" troop="snowball_berserker_troop"
+		hero_idle_anim="act_sturgia_mp_ulfhednar_idle" troop_idle_anim="act_idle_2h_1"
+		multiplier="1.0" cost="100" casual_cost="100" battle_cost="100"
+		icon="Special_Axeman" melee_ai="50" ranged_ai="85" armor="7"
+		movement_speed="0.81" combat_movement_speed="0.9" acceleration="1.6" hitpoints="100">
+		<Perks>
+			<!-- Шапки: при любом перке при спавне выдается случайная зимняя шапка -->
+			<Perk game_mode="all" name="{=!}Случайная шапка" description="{=!}При каждом появлении выдаётся случайная зимняя шапка и 100 снежков." icon="PerkGeneral" perk_list="1">
+				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
+					<Group><Item slot="Head" item="mp_nordic_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_northern_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_nordic_leather_cap" /></Group>
+					<Group><Item slot="Head" item="mp_fur_hat" /></Group>
+					<Group><Item slot="Head" item="mp_upturned_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_fur_hood" /></Group>
+					<Group><Item slot="Head" item="mp_peaked_fur_hood" /></Group>
+					<Group><Item slot="Head" item="mp_nomad_padded_hood" /></Group>
+					<Group><Item slot="Head" item="mp_wolfhead" /></Group>
+					<Group><Item slot="Head" item="mp_bearhead" /></Group>
+				</RandomOnSpawnEffect>
+			</Perk>
+			<Perk game_mode="all" name="{=!}Меховые варежки" description="{=!}Кожаные рукавицы и случайная зимняя шапка при появлении." icon="PerkToughness" perk_list="1">
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Gloves" item="mp_leather_gloves" />
+				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
+					<Group><Item slot="Head" item="mp_nordic_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_northern_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_nordic_leather_cap" /></Group>
+					<Group><Item slot="Head" item="mp_fur_hat" /></Group>
+					<Group><Item slot="Head" item="mp_upturned_fur_cap" /></Group>
+					<Group><Item slot="Head" item="mp_fur_hood" /></Group>
+					<Group><Item slot="Head" item="mp_peaked_fur_hood" /></Group>
+					<Group><Item slot="Head" item="mp_nomad_padded_hood" /></Group>
+					<Group><Item slot="Head" item="mp_wolfhead" /></Group>
+					<Group><Item slot="Head" item="mp_bearhead" /></Group>
+				</RandomOnSpawnEffect>
+			</Perk>
+
+			<!-- Одеяния стургийских берсерков (в красном цвете фракции Снежки) -->
+			<Perk game_mode="all" name="{=!}Берсерк" description="{=!}Красные шаровары стургийского берсерка и шкура на плечах." icon="PerkBloodRage" perk_list="2" />
+			<Perk game_mode="all" name="{=!}Берсерк в шкуре" description="{=!}Красные укреплённые шаровары берсерка, медвежья шкура и наручи." icon="PerkToughness" perk_list="2">
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Body" item="mp_armored_baggy_trunks" />
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Cape" item="mp_bearskin" />
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Gloves" item="mp_highland_gloves" />
+			</Perk>
+			<Perk game_mode="all" name="{=!}Зимняя шуба" description="{=!}Тёплый красный тулуп, волчья шкура на плечах и кожаные рукавицы." icon="PerkGeneral" perk_list="2">
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Body" item="mp_heavy_nordic_coat" />
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Cape" item="mp_wolf_shoulder" />
+				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Gloves" item="mp_leather_gloves" />
+			</Perk>
+		</Perks>
+	</MPClassDivision>
 </MPClassDivisions>
