@@ -24,7 +24,7 @@
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "b777ce2586c80fd57b9d9e84a54ca6ee965fc22a8fe1e7b45e84427765999f3d",
+      "Sha256": "4a589c6b2755f9cbcc3e3be66fc839cf7fed1db83c3651dd804e32856bbdeb9d",
       "Size": 424448
     },
     {
@@ -34,7 +34,7 @@
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.dll",
-      "Sha256": "9927ff899749e6d0be82a49ae2f08c1e00a399cede999840408e63815948deab",
+      "Sha256": "68fdf697d3dc69c5b1bac2c70783d3731af544b997a1b0768ab05ed1fb35ae06",
       "Size": 284672
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.Client.dll",
-      "Sha256": "b777ce2586c80fd57b9d9e84a54ca6ee965fc22a8fe1e7b45e84427765999f3d",
+      "Sha256": "4a589c6b2755f9cbcc3e3be66fc839cf7fed1db83c3651dd804e32856bbdeb9d",
       "Size": 424448
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.dll",
-      "Sha256": "9927ff899749e6d0be82a49ae2f08c1e00a399cede999840408e63815948deab",
+      "Sha256": "68fdf697d3dc69c5b1bac2c70783d3731af544b997a1b0768ab05ed1fb35ae06",
       "Size": 284672
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "b777ce2586c80fd57b9d9e84a54ca6ee965fc22a8fe1e7b45e84427765999f3d",
+      "Sha256": "4a589c6b2755f9cbcc3e3be66fc839cf7fed1db83c3651dd804e32856bbdeb9d",
       "Size": 424448
     },
     {
@@ -94,7 +94,7 @@
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.dll",
-      "Sha256": "9927ff899749e6d0be82a49ae2f08c1e00a399cede999840408e63815948deab",
+      "Sha256": "68fdf697d3dc69c5b1bac2c70783d3731af544b997a1b0768ab05ed1fb35ae06",
       "Size": 284672
     },
     {
