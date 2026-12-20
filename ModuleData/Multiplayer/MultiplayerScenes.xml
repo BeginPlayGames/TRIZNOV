@@ -79,4 +79,9 @@
     <GameType name="PropHunt" />
     <GameType name="Battle" />
   </Scene>
+
+  <!-- Hunger Games Maps -->
+  <Scene name="HungerGames">
+    <GameType name="HungerGames" />
+  </Scene>
 </MultiplayerScenes>
