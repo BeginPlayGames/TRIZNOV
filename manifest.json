@@ -24,8 +24,8 @@
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "9b273315bd6ea0e5ca43b29e0986dbfabde2a39970ec17b8f57ffe3fefc3074e",
-      "Size": 424448
+      "Sha256": "16f16ab1aa453885368b658c7b33e82f6a92e8c73ab85a02c720b73e93688bf4",
+      "Size": 424960
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.deps.json",
@@ -34,8 +34,8 @@
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.dll",
-      "Sha256": "f1b2888459bcec5ed71efbf2095a79452ea28a4059faf3309227fe4ff4e1a144",
-      "Size": 289792
+      "Sha256": "738a66d573b39572ea1a005c9d3a5f3a526c0ce7d6794ea1eae284206e98e42e",
+      "Size": 290816
     },
     {
       "Path": "bin/Win64_Shipping_Client/0Harmony.dll",
@@ -54,8 +54,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.Client.dll",
-      "Sha256": "9b273315bd6ea0e5ca43b29e0986dbfabde2a39970ec17b8f57ffe3fefc3074e",
-      "Size": 424448
+      "Sha256": "16f16ab1aa453885368b658c7b33e82f6a92e8c73ab85a02c720b73e93688bf4",
+      "Size": 424960
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.deps.json",
@@ -64,8 +64,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.dll",
-      "Sha256": "f1b2888459bcec5ed71efbf2095a79452ea28a4059faf3309227fe4ff4e1a144",
-      "Size": 289792
+      "Sha256": "738a66d573b39572ea1a005c9d3a5f3a526c0ce7d6794ea1eae284206e98e42e",
+      "Size": 290816
     },
     {
       "Path": "bin/Win64_Shipping_Server/0Harmony.dll",
@@ -84,8 +84,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "9b273315bd6ea0e5ca43b29e0986dbfabde2a39970ec17b8f57ffe3fefc3074e",
-      "Size": 424448
+      "Sha256": "16f16ab1aa453885368b658c7b33e82f6a92e8c73ab85a02c720b73e93688bf4",
+      "Size": 424960
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.deps.json",
@@ -94,8 +94,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.dll",
-      "Sha256": "f1b2888459bcec5ed71efbf2095a79452ea28a4059faf3309227fe4ff4e1a144",
-      "Size": 289792
+      "Sha256": "738a66d573b39572ea1a005c9d3a5f3a526c0ce7d6794ea1eae284206e98e42e",
+      "Size": 290816
     },
     {
       "Path": "ModuleData/action_sets.xml",
