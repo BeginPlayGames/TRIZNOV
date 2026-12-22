@@ -1,4 +1,4 @@
-372
+380
 flora_entity flora_grass_a
 flora_entity flora_grass_b
 flora_entity flora_reed_a
@@ -15,7 +15,7 @@ flora_entity tree_high_a
 flora_entity tree_high_b
 flora_entity tree_high_c
 flora_entity tree_high_d
-mesh bd_wood_heap_a
+mesh arabian_ladder_wood_a
 mesh fire_stones_battania
 mesh negative_light_mesh
 mesh stone_pile_d
@@ -25,6 +25,7 @@ prefab _barrier_16x04m
 prefab _dark_ambient_light
 prefab a_spr_light
 prefab ambient_sound_emitter
+prefab arabian_ladder_wood_a
 prefab armor_merchant_clothes_b
 prefab armor_merchant_clothes_c
 prefab armor_merchant_clothes_d
@@ -39,6 +40,8 @@ prefab aserai_dungeon_cell_bars_opened
 prefab aserai_street_tent_a
 prefab attacker_spawn_visual
 prefab battania_castle_corner_b
+prefab battania_castle_keep_wood_stake_b
+prefab battania_castle_keep_wood_stake_c
 prefab battania_pit_a
 prefab battania_stone_a
 prefab battania_stone_b
@@ -138,6 +141,10 @@ prefab cave_corner_a
 prefab cave_corridor_a
 prefab cave_corridor_b
 prefab cave_corridor_c
+prefab cave_desert_rock_wall_a
+prefab cave_desert_rock_wall_b
+prefab cave_desert_rock_wall_f
+prefab cave_desert_rock_wall_g
 prefab cave_entry_a
 prefab cave_floor_a
 prefab cave_interior_a
@@ -312,6 +319,7 @@ prefab triznov_hg_loot_ranged
 prefab triznov_hg_loot_shield
 prefab triznov_hg_pickup_armor
 prefab triznov_hg_pickup_heal
+prefab triznov_hg_spawn
 prefab valley_mountain_a
 prefab valley_mountain_d
 prefab valley_mountain_e

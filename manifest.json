@@ -1054,22 +1054,22 @@
     },
     {
       "Path": "SceneObj/HungerGames/navmesh.bin",
-      "Sha256": "196ecb75f7fe7ed53a735ab0296a0ea51b16f7c89d6ceb18420c272cafbd6512",
-      "Size": 262582
+      "Sha256": "A9C27543C57A885ED20E391DA1533955B79CBE4BCA1414F9F06AB6AA9496DBAB",
+      "Size": 2770730
     },
     {
       "Path": "SceneObj/HungerGames/references.txt",
-      "Sha256": "077bb78fb97f72941dbfb151cd79c39532a98196a9f7bda51cf1b154ad5941d0",
-      "Size": 8847
+      "Sha256": "7AF2DDBD339187BFEE60D19BE00BCF5CDFBC6A3078C644B1DE626250C9227F14",
+      "Size": 9113
     },
     {
       "Path": "SceneObj/HungerGames/scene.xscene",
-      "Sha256": "be1912d5407e725d2d43c3bdb7a5ddec9afdffe422cc3f56481f8f6394d76f6a",
-      "Size": 403806
+      "Sha256": "A7436B7F5D2835E0F00DDBC458B7EC1FEC15ECD8328F3CBC414303293E336ED2",
+      "Size": 409531
     },
     {
       "Path": "SceneObj/HungerGames/terrain.bin",
-      "Sha256": "e21766c5ae856dfaa2e55df96a994689e1efd69f2aa23d11e5b7ea7d0caf72d1",
+      "Sha256": "3E0C1A5EEBB4E5C3B8AD289374BB0BE64695161ED6F80E6127AB9CD1DAB88026",
       "Size": 291011
     },
     {
