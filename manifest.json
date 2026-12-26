@@ -1,5 +1,5 @@
 {
-  "Version": "2.0.6",
+  "Version": "2.0.7",
   "UpdatedAt": "2026-12-20T11:06:34Z",
   "Files": [
     {
@@ -24,8 +24,8 @@
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "E18F9153EFCEE3E1A020700D41E31EE491C5B5B75755AB1887BDEF06C4F44A16",
-      "Size": 434688
+      "Sha256": "D777D89FA5D8445CA5F44FFF8B6A92BB6AF0FE6890072EFDC29B50BE752021B2",
+      "Size": 450048
     },
     {
       "Path": "bin/Linux64_Shipping_Server/TRIZNOV.deps.json",
@@ -54,8 +54,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.Client.dll",
-      "Sha256": "E18F9153EFCEE3E1A020700D41E31EE491C5B5B75755AB1887BDEF06C4F44A16",
-      "Size": 434688
+      "Sha256": "D777D89FA5D8445CA5F44FFF8B6A92BB6AF0FE6890072EFDC29B50BE752021B2",
+      "Size": 450048
     },
     {
       "Path": "bin/Win64_Shipping_Client/TRIZNOV.deps.json",
@@ -84,8 +84,8 @@
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.Client.dll",
-      "Sha256": "E18F9153EFCEE3E1A020700D41E31EE491C5B5B75755AB1887BDEF06C4F44A16",
-      "Size": 434688
+      "Sha256": "D777D89FA5D8445CA5F44FFF8B6A92BB6AF0FE6890072EFDC29B50BE752021B2",
+      "Size": 450048
     },
     {
       "Path": "bin/Win64_Shipping_Server/TRIZNOV.deps.json",
