@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <MPClassDivisions>
 	<!-- ======================================================== -->
-	<!-- 01 ГОЛОТА ТРИЗНОВА                                        -->
+	<!-- 01 ЛЕГКИЙ ПЕХОТИНЕЦ                                       -->
 	<!-- ======================================================== -->
 	<MPClassDivision
 		id="yar_01_voulgier"
@@ -14,14 +14,14 @@
 		cost="100"
 		casual_cost="100"
 		battle_cost="100"
-		icon="Infantry_Heavy"
+		icon="Infantry_Light"
 		melee_ai="70"
 		ranged_ai="0"
-		armor="40"
-		movement_speed="0.79"
-		combat_movement_speed="0.82"
+		armor="28"
+		movement_speed="0.83"
+		combat_movement_speed="0.86"
 		acceleration="2.4"
-		hitpoints="160">
+		hitpoints="145">
 		<Perks>
 			<!-- Левый перк: Оружие -->
 			<Perk game_mode="all" name="{=!}Меч" description="{=!}Одноручный меч, щит и копьё." icon="PerkSword" perk_list="1">
@@ -42,14 +42,14 @@
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_vlandian_pike" />
 			</Perk>
 
-			<!-- Правый перк: Снаряжение Голоты (настраивается в Арсенале) -->
-			<Perk game_mode="all" name="{=!}Снаряжение Арсенала" description="{=!}Использует ваш индивидуальный наряд, собранный в Арсенале." icon="PerkVillageMilitia" perk_list="2">
+			<!-- Правый перк: Снаряжение персонажа (настраивается в Арсенале) -->
+			<Perk game_mode="all" name="{=!}Снаряжение персонажа" description="{=!}Использует внешний вид вашего персонажа из Арсенала (чистая косметика)." icon="PerkVillageMilitia" perk_list="2">
 			</Perk>
 		</Perks>
 	</MPClassDivision>
 
 	<!-- ======================================================== -->
-	<!-- 02 ПАНЫ (И СЛУГИ)                                         -->
+	<!-- 02 ТЯЖЕЛЫЙ ПЕХОТИНЕЦ                                      -->
 	<!-- ======================================================== -->
 	<MPClassDivision
 		id="yar_01_lord"
@@ -65,43 +65,43 @@
 		icon="Infantry_Heavy"
 		melee_ai="70"
 		ranged_ai="0"
-		armor="45"
-		movement_speed="0.78"
-		combat_movement_speed="0.81"
+		armor="48"
+		movement_speed="0.77"
+		combat_movement_speed="0.80"
 		acceleration="2.4"
-		hitpoints="160">
+		hitpoints="170">
 		<Perks>
-			<!-- Левый перк: Оружие Панов -->
-			<Perk game_mode="all" name="{=!}Меч" description="{=!}Одноручный меч, щит пана и копьё." icon="PerkSword" perk_list="1">
+			<!-- Левый перк: Оружие -->
+			<Perk game_mode="all" name="{=!}Меч" description="{=!}Одноручный меч, щит и копьё." icon="PerkSword" perk_list="1">
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_long_sword" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_pan_shield" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="triznov_spear" />
 			</Perk>
-			<Perk game_mode="all" name="{=!}Булава" description="{=!}Тяжёлая булава, щит пана и копьё." icon="PerkMaces" perk_list="1">
+			<Perk game_mode="all" name="{=!}Булава" description="{=!}Тяжёлая булава, щит и копьё." icon="PerkMaces" perk_list="1">
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_mace" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_pan_shield" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="triznov_spear" />
 			</Perk>
-			<Perk game_mode="all" name="{=!}Топор" description="{=!}Боевой топор, щит пана и копьё." icon="PerkHeavyAxe" perk_list="1">
+			<Perk game_mode="all" name="{=!}Топор" description="{=!}Боевой топор, щит и копьё." icon="PerkHeavyAxe" perk_list="1">
 				<Effect type="ShieldDamage" value="0.2" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_axe" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_pan_shield" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="triznov_spear" />
 			</Perk>
-			<Perk game_mode="all" name="{=!}Пика" description="{=!}Меч, щит пана и длинная пехотная пика." icon="PerkPikes" perk_list="1">
+			<Perk game_mode="all" name="{=!}Пика" description="{=!}Меч, щит и длинная пехотная пика." icon="PerkPikes" perk_list="1">
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_long_sword" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_pan_shield" />
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_vlandian_pike" />
 			</Perk>
 
-			<!-- Правый перк: Снаряжение Панов (настраивается в Арсенале) -->
-			<Perk game_mode="all" name="{=!}Снаряжение Арсенала" description="{=!}Использует ваш индивидуальный наряд, собранный в Арсенале." icon="PerkArmorUpgrade" perk_list="2">
+			<!-- Правый перк: Снаряжение персонажа (настраивается в Арсенале) -->
+			<Perk game_mode="all" name="{=!}Снаряжение персонажа" description="{=!}Использует внешний вид вашего персонажа из Арсенала (чистая косметика)." icon="PerkArmorUpgrade" perk_list="2">
 			</Perk>
 		</Perks>
 	</MPClassDivision>
 
 	<!-- ======================================================== -->
-	<!-- 03 СТРЕЛОК ГОЛОТЫ                                         -->
+	<!-- 03 СТРЕЛОК                                                -->
 	<!-- ======================================================== -->
 	<MPClassDivision
 		id="yar_02_archer"
@@ -135,195 +135,18 @@
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="mp_arrows_bodkin" />
 			</Perk>
 
-			<!-- Правый перк: Вспомогательное снаряжение и случайный наряд -->
-			<Perk game_mode="all" name="{=!}Павеза" description="{=!}Большая ростовая павеза за спиной (клавиша P) и случайная одежда стрелка." icon="PerkLargerShields" perk_list="2">
+			<!-- Правый перк: Вспомогательное снаряжение (броня из Арсенала) -->
+			<Perk game_mode="all" name="{=!}Павеза" description="{=!}Большая ростовая павеза за спиной (клавиша P)." icon="PerkLargerShields" perk_list="2">
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item3" item="triznov_pavise_shield" />
-				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
-					<Group>
-						<Item slot="Head" item="bb_skullcap" />
-						<Item slot="Body" item="bb_surcoat_gambeson_alt" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_1" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_1_bare" />
-						<Item slot="Body" item="bb_jupon_short" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_gambeson_tabard_heraldry" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-				</RandomOnSpawnEffect>
 			</Perk>
-			<Perk game_mode="all" name="{=!}Копьё" description="{=!}Короткое пехотное копьё для защиты от коней и случайная одежда стрелка." icon="PerkSpears" perk_list="2">
+			<Perk game_mode="all" name="{=!}Копьё" description="{=!}Короткое пехотное копьё для защиты от коней." icon="PerkSpears" perk_list="2">
 				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item3" item="triznov_spear" />
-				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
-					<Group>
-						<Item slot="Head" item="bb_skullcap" />
-						<Item slot="Body" item="bb_surcoat_gambeson_alt" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_1" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_1_bare" />
-						<Item slot="Body" item="bb_jupon_short" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_gambeson_tabard_heraldry" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-				</RandomOnSpawnEffect>
 			</Perk>
 		</Perks>
 	</MPClassDivision>
 
 	<!-- ======================================================== -->
-	<!-- 04 БАРОН НОВАК                                            -->
-	<!-- ======================================================== -->
-	<MPClassDivision
-		id="yar_06_baron_triznov"
-		culture="Culture.triznov"
-		hero="mp_baron_triznov_hero"
-		troop="mp_baron_triznov_troop"
-		hero_idle_anim="act_vlandia_mp_sergeant_idle"
-		troop_idle_anim="act_idle_1h_with_shield_1_left_stance"
-		hero_mount_idle_anim="act_vlandia_mp_knight_mount_idle"
-		troop_mount_idle_anim="act_horse_idle_1"
-		multiplier="1.0"
-		cost="100"
-		casual_cost="100"
-		battle_cost="100"
-		icon="Infantry_Heavy"
-		melee_ai="80"
-		ranged_ai="0"
-		armor="45"
-		movement_speed="0.77"
-		combat_movement_speed="0.80"
-		acceleration="2.3"
-		hitpoints="160">
-		<Perks>
-			<!-- Левый перк: Пеший / Верхом -->
-			<Perk game_mode="all" name="{=!}Пеший" description="{=!}Тяжёлый командир с длинным копьём.{newline}{newline}+5 к броне" icon="PerkFrontliner" perk_list="1">
-				<OnSpawnEffect type="ArmorOnSpawn" value="5" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_western_long_spear" />
-			</Perk>
-			<Perk game_mode="all" name="{=!}Верхом" description="{=!}Королевский бронированный конь с рыцарской пикой." icon="PerkAgileHorses" perk_list="1">
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Horse" item="mp_vlandia_horse" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="HorseHarness" item="bb_horse_barding_2_5" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_western_lance" />
-			</Perk>
-		</Perks>
-	</MPClassDivision>
-
-	<!-- ======================================================== -->
-	<!-- 05 ПРОФЕССИИ (МАСТЕР)                                     -->
-	<!-- ======================================================== -->
-	<MPClassDivision
-		id="yar_05_craftsman"
-		culture="Culture.triznov"
-		hero="mp_craftsman_yar_hero"
-		troop="mp_craftsman_yar_troop"
-		hero_idle_anim="act_vlandia_mp_sergeant_idle"
-		troop_idle_anim="act_idle_1h_with_shield_1_left_stance"
-		multiplier="1.0"
-		cost="100"
-		casual_cost="100"
-		battle_cost="100"
-		icon="Infantry_Heavy"
-		melee_ai="80"
-		ranged_ai="50"
-		armor="42"
-		movement_speed="0.79"
-		combat_movement_speed="0.82"
-		acceleration="2.4"
-		hitpoints="160">
-		<Perks>
-			<!-- Левый перк: Мастер -->
-			<Perk game_mode="all" name="{=!}Мастер" description="{=!}Мастер своего дела: королевский жупон с нагрудником, худ с фестонами, стургийская меховая шапка, длинный меч, щит мастера и стургийский двуручный молот." icon="PerkFrontliner" perk_list="1">
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_long_sword" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_master_shield" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_sturgia_twohanded_hammer" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Head" item="mp_nordic_fur_cap" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Body" item="bb_jupon_royal_2_breastplate" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Cape" item="bb_dagged_hood_1" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Leg" item="bb_zizka_legs_realistic_tc" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Gloves" item="bb_composite_gauntlets_tc" />
-			</Perk>
-			<!-- Левый перк: Знаменосец -->
-			<Perk game_mode="all" name="{=!}Знаменосец" description="{=!}Знаменосец Голоты: боевое знамя Тризнова в левой руке, длинный меч и одежда ополчения Голоты." icon="PerkHoldTheLine" perk_list="1">
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="mp_vlandian_long_sword" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_banner" />
-				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_surcoat_gambeson" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_1" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_1_bare" />
-						<Item slot="Body" item="bb_surcoat_gambeson_1" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_gambeson_tabard_heraldry" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-				</RandomOnSpawnEffect>
-			</Perk>
-			<!-- Левый перк: Барабанщик -->
-			<Perk game_mode="all" name="{=!}Барабанщик" description="{=!}Походный барабанщик Голоты: барабан и колотушка в руках, длинный меч на поясе. Зажмите ПКМ (блок) с барабаном в руках, чтобы задавать маршевый ритм." icon="PerkHoldTheLine" perk_list="1">
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item0" item="triznov_drumstick" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item1" item="triznov_drum" />
-				<OnSpawnEffect type="AlternativeEquipmentOnSpawn" slot="Item2" item="mp_vlandian_long_sword" />
-				<RandomOnSpawnEffect type="RandomEquipmentOnSpawn">
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_surcoat_gambeson" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_1" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_1_bare" />
-						<Item slot="Body" item="bb_surcoat_gambeson_1" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-					<Group>
-						<Item slot="Head" item="bb_kettle_2_bare" />
-						<Item slot="Body" item="bb_gambeson_tabard_heraldry" />
-						<Item slot="Cape" item="bb_hood_lowered" />
-						<Item slot="Leg" item="bb_hose_2" />
-						<Item slot="Gloves" item="bb_leather_gloves" />
-					</Group>
-				</RandomOnSpawnEffect>
-			</Perk>
-		</Perks>
-	</MPClassDivision>
-	<!-- ======================================================== -->
-	<!-- 06 КОННАЯ ГОЛОТА (ТРИЗНОВ ЛЕГКАЯ КАВАЛЕРИЯ)               -->
+	<!-- 04 КАВАЛЕРИСТ                                             -->
 	<!-- ======================================================== -->
 	<MPClassDivision
 		id="yar_07_cavalry"
@@ -341,11 +164,11 @@
 		icon="Cavalry_Light"
 		melee_ai="75"
 		ranged_ai="0"
-		armor="25"
+		armor="32"
 		movement_speed="0.79"
 		combat_movement_speed="0.82"
 		acceleration="2.4"
-		hitpoints="140">
+		hitpoints="145">
 		<Perks>
 			<!-- Левый перк: Оружие ближнего боя -->
 			<Perk game_mode="all" name="{=!}Меч" description="{=!}Одноручный меч и щит голоты." icon="PerkSword" perk_list="1">

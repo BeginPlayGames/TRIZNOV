@@ -5,7 +5,7 @@
 		id="mp_shock_infantry_yar_hero"
 		default_group="Infantry"
 		level="30"
-		name="{=!}Голота"
+		name="{=!}Легкий пехотинец"
 		occupation="Soldier"
 		is_hero="true"
 		culture="Culture.triznov">
@@ -74,7 +74,7 @@
 		id="mp_shock_infantry_yar_troop"
 		default_group="Infantry"
 		level="30"
-		name="{=!}Голота"
+		name="{=!}Легкий пехотинец"
 		occupation="Soldier"
 		culture="Culture.triznov">
 		<face>
@@ -143,7 +143,7 @@
 		id="mp_lord_yar_hero"
 		default_group="Infantry"
 		level="30"
-		name="{=!}Паны"
+		name="{=!}Тяжелый пехотинец"
 		occupation="Soldier"
 		is_hero="true"
 		culture="Culture.triznov">
@@ -188,7 +188,7 @@
 		id="mp_lord_yar_troop"
 		default_group="Infantry"
 		level="30"
-		name="{=!}Паны"
+		name="{=!}Тяжелый пехотинец"
 		occupation="Soldier"
 		culture="Culture.triznov">
 		<face>
@@ -551,7 +551,7 @@
 		id="mp_cavalry_yar_hero"
 		default_group="Cavalry"
 		level="25"
-		name="{=!}Конная Голота"
+		name="{=!}Кавалерист"
 		occupation="Soldier"
 		is_hero="true"
 		culture="Culture.triznov">
@@ -593,7 +593,7 @@
 		id="mp_cavalry_yar_troop"
 		default_group="Cavalry"
 		level="25"
-		name="{=!}Конная Голота"
+		name="{=!}Кавалерист"
 		occupation="Soldier"
 		culture="Culture.triznov">
 		<face>
